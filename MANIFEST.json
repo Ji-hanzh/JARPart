@@ -7,11 +7,6 @@
       "sha256": "097e9d9f186e43fbb657950fb7f834c740b6e6e2f659faa9743b35f51cd57870"
     },
     {
-      "path": "CITATION.cff",
-      "bytes": 536,
-      "sha256": "e45617c570b626b96d3c2f6994a9180a1aa11568b0e6a2110344288b127ecc8f"
-    },
-    {
       "path": "config/cache_lock.json",
       "bytes": 13483,
       "sha256": "59f861dc401979fe4c7b700fe2bfe4e500f205f4b221dfa2fed7b2b5899504fd"
@@ -182,14 +177,9 @@
       "sha256": "f068b49a7f6cd37c61ec5face31190c6e9c209be522d55efb91197827f7898bf"
     },
     {
-      "path": "README.md",
-      "bytes": 3512,
-      "sha256": "5a52e386c97d6fb17920743bd266a9c0741d941065156d50ef08ded1466862dc"
-    },
-    {
       "path": "README_CN.md",
-      "bytes": 1045,
-      "sha256": "f824b7492e60a005dd539fd4d633482fb6d88f7bfc8985de18312cb6018485e1"
+      "bytes": 1068,
+      "sha256": "5b457602787825333dd7bff522dc045da70d5be724f99950e8b848b653b144cc"
     },
     {
       "path": "requirements.txt",
@@ -210,11 +200,6 @@
       "path": "tests/search_invariants.py",
       "bytes": 5539,
       "sha256": "950376dbc44a85d9939d472132cf194116c243eca999ed443b7c4ba63075b9b6"
-    },
-    {
-      "path": "THIRD_PARTY.md",
-      "bytes": 782,
-      "sha256": "fe86f5c7e4cfc1537b5b1d4ac5d911367191eb8b4c2230ec20b8555165c12f41"
     },
     {
       "path": "tools/install_caches.py",

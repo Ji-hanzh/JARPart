@@ -13,5 +13,5 @@ JARPart 面向具有固定节点、容量与最大通信跳数约束的多 FPGA 
 安装与运行命令见 [README.md](README.md)，输入格式见 [docs/INTERFACE.md](docs/INTERFACE.md)。
 使用 Linux 或 WSL，安装 `requirements.txt` 中的依赖后，通过 `python run.py --help` 查看入口。
 
-真实电路社区缓存作为 GitHub Release 附件提供，包含 30 个电路的 Fixed/Non-Fixed 共 60 份社区编号。
+仓库根目录的[电路社区缓存包](JARPart_circuit_caches_20260929.tar.gz)，包含 30 个电路的 Fixed/Non-Fixed 共 60 份社区编号。
 缓存需要与输入图和节点顺序匹配。
