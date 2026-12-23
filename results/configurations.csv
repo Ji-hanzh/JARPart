@@ -1,0 +1,121 @@
+﻿case_id,manuscript_table,benchmark,topology,assignment,Hmax,circuit
+table4__sparcT1_core,III,Titan23,MFS1,Fixed,1,sparcT1_core
+table4__neuron,III,Titan23,MFS1,Fixed,1,neuron
+table4__stereo_vision,III,Titan23,MFS1,Fixed,1,stereo_vision
+table4__des90,III,Titan23,MFS1,Fixed,1,des90
+table4__SLAM_spheric,III,Titan23,MFS1,Fixed,1,SLAM_spheric
+table4__cholesky_mc,III,Titan23,MFS1,Fixed,1,cholesky_mc
+table4__segmentation,III,Titan23,MFS1,Fixed,1,segmentation
+table4__bitonic_mesh,III,Titan23,MFS1,Fixed,1,bitonic_mesh
+table4__dart,III,Titan23,MFS1,Fixed,1,dart
+table4__openCV,III,Titan23,MFS1,Fixed,1,openCV
+table4__stap_qrd,III,Titan23,MFS1,Fixed,1,stap_qrd
+table4__minres,III,Titan23,MFS1,Fixed,1,minres
+table4__cholesky_bdti,III,Titan23,MFS1,Fixed,1,cholesky_bdti
+table4__denoise,III,Titan23,MFS1,Fixed,1,denoise
+table4__sparcT2_core,III,Titan23,MFS1,Fixed,1,sparcT2_core
+table4__gsm_switch,III,Titan23,MFS1,Fixed,1,gsm_switch
+table4__mes_noc,III,Titan23,MFS1,Fixed,1,mes_noc
+table4__LU_Network,III,Titan23,MFS1,Fixed,1,LU_Network
+table4__LU230,III,Titan23,MFS1,Fixed,1,LU230
+table4__sparcT1_chip2,III,Titan23,MFS1,Fixed,1,sparcT1_chip2
+table4__directrf,III,Titan23,MFS1,Fixed,1,directrf
+table4__bitcoin_miner,III,Titan23,MFS1,Fixed,1,bitcoin_miner
+table5__case1,IV,TopoPart synthetic,MFS2,Fixed,1,case1
+table5__case2,IV,TopoPart synthetic,MFS2,Fixed,1,case2
+table5__case3,IV,TopoPart synthetic,MFS2,Fixed,1,case3
+table5__case4,IV,TopoPart synthetic,MFS2,Fixed,1,case4
+table5__case5,IV,TopoPart synthetic,MFS2,Fixed,1,case5
+table5__case6,IV,TopoPart synthetic,MFS2,Fixed,1,case6
+table5__case7,IV,TopoPart synthetic,MFS2,Fixed,1,case7
+table5__case8,IV,TopoPart synthetic,MFS2,Fixed,1,case8
+table6__sparcT1_core,V,Titan23,MFS1,Fixed,2,sparcT1_core
+table6__neuron,V,Titan23,MFS1,Fixed,2,neuron
+table6__stereo_vision,V,Titan23,MFS1,Fixed,2,stereo_vision
+table6__des90,V,Titan23,MFS1,Fixed,2,des90
+table6__SLAM_spheric,V,Titan23,MFS1,Fixed,2,SLAM_spheric
+table6__cholesky_mc,V,Titan23,MFS1,Fixed,2,cholesky_mc
+table6__segmentation,V,Titan23,MFS1,Fixed,2,segmentation
+table6__bitonic_mesh,V,Titan23,MFS1,Fixed,2,bitonic_mesh
+table6__dart,V,Titan23,MFS1,Fixed,2,dart
+table6__openCV,V,Titan23,MFS1,Fixed,2,openCV
+table6__stap_qrd,V,Titan23,MFS1,Fixed,2,stap_qrd
+table6__minres,V,Titan23,MFS1,Fixed,2,minres
+table6__cholesky_bdti,V,Titan23,MFS1,Fixed,2,cholesky_bdti
+table6__denoise,V,Titan23,MFS1,Fixed,2,denoise
+table6__sparcT2_core,V,Titan23,MFS1,Fixed,2,sparcT2_core
+table6__gsm_switch,V,Titan23,MFS1,Fixed,2,gsm_switch
+table6__mes_noc,V,Titan23,MFS1,Fixed,2,mes_noc
+table6__LU_Network,V,Titan23,MFS1,Fixed,2,LU_Network
+table6__LU230,V,Titan23,MFS1,Fixed,2,LU230
+table6__sparcT1_chip2,V,Titan23,MFS1,Fixed,2,sparcT1_chip2
+table6__directrf,V,Titan23,MFS1,Fixed,2,directrf
+table6__bitcoin_miner,V,Titan23,MFS1,Fixed,2,bitcoin_miner
+table7__case1,VI,TopoPart synthetic,MFS2,Fixed,2,case1
+table7__case2,VI,TopoPart synthetic,MFS2,Fixed,2,case2
+table7__case3,VI,TopoPart synthetic,MFS2,Fixed,2,case3
+table7__case4,VI,TopoPart synthetic,MFS2,Fixed,2,case4
+table7__case5,VI,TopoPart synthetic,MFS2,Fixed,2,case5
+table7__case6,VI,TopoPart synthetic,MFS2,Fixed,2,case6
+table7__case7,VI,TopoPart synthetic,MFS2,Fixed,2,case7
+table7__case8,VI,TopoPart synthetic,MFS2,Fixed,2,case8
+table8__sparcT1_core,VII,Titan23,MFS1,Non-Fixed,1,sparcT1_core
+table8__neuron,VII,Titan23,MFS1,Non-Fixed,1,neuron
+table8__stereo_vision,VII,Titan23,MFS1,Non-Fixed,1,stereo_vision
+table8__des90,VII,Titan23,MFS1,Non-Fixed,1,des90
+table8__SLAM_spheric,VII,Titan23,MFS1,Non-Fixed,1,SLAM_spheric
+table8__cholesky_mc,VII,Titan23,MFS1,Non-Fixed,1,cholesky_mc
+table8__segmentation,VII,Titan23,MFS1,Non-Fixed,1,segmentation
+table8__bitonic_mesh,VII,Titan23,MFS1,Non-Fixed,1,bitonic_mesh
+table8__dart,VII,Titan23,MFS1,Non-Fixed,1,dart
+table8__openCV,VII,Titan23,MFS1,Non-Fixed,1,openCV
+table8__stap_qrd,VII,Titan23,MFS1,Non-Fixed,1,stap_qrd
+table8__minres,VII,Titan23,MFS1,Non-Fixed,1,minres
+table8__cholesky_bdti,VII,Titan23,MFS1,Non-Fixed,1,cholesky_bdti
+table8__denoise,VII,Titan23,MFS1,Non-Fixed,1,denoise
+table8__sparcT2_core,VII,Titan23,MFS1,Non-Fixed,1,sparcT2_core
+table8__gsm_switch,VII,Titan23,MFS1,Non-Fixed,1,gsm_switch
+table8__mes_noc,VII,Titan23,MFS1,Non-Fixed,1,mes_noc
+table8__LU_Network,VII,Titan23,MFS1,Non-Fixed,1,LU_Network
+table8__LU230,VII,Titan23,MFS1,Non-Fixed,1,LU230
+table8__sparcT1_chip2,VII,Titan23,MFS1,Non-Fixed,1,sparcT1_chip2
+table8__directrf,VII,Titan23,MFS1,Non-Fixed,1,directrf
+table8__bitcoin_miner,VII,Titan23,MFS1,Non-Fixed,1,bitcoin_miner
+table9__case1,VIII,TopoPart synthetic,MFS2,Non-Fixed,1,case1
+table9__case2,VIII,TopoPart synthetic,MFS2,Non-Fixed,1,case2
+table9__case3,VIII,TopoPart synthetic,MFS2,Non-Fixed,1,case3
+table9__case4,VIII,TopoPart synthetic,MFS2,Non-Fixed,1,case4
+table9__case5,VIII,TopoPart synthetic,MFS2,Non-Fixed,1,case5
+table9__case6,VIII,TopoPart synthetic,MFS2,Non-Fixed,1,case6
+table9__case7,VIII,TopoPart synthetic,MFS2,Non-Fixed,1,case7
+table9__case8,VIII,TopoPart synthetic,MFS2,Non-Fixed,1,case8
+table10__sparcT1_core,IX,Titan23,MFS1,Non-Fixed,2,sparcT1_core
+table10__neuron,IX,Titan23,MFS1,Non-Fixed,2,neuron
+table10__stereo_vision,IX,Titan23,MFS1,Non-Fixed,2,stereo_vision
+table10__des90,IX,Titan23,MFS1,Non-Fixed,2,des90
+table10__SLAM_spheric,IX,Titan23,MFS1,Non-Fixed,2,SLAM_spheric
+table10__cholesky_mc,IX,Titan23,MFS1,Non-Fixed,2,cholesky_mc
+table10__segmentation,IX,Titan23,MFS1,Non-Fixed,2,segmentation
+table10__bitonic_mesh,IX,Titan23,MFS1,Non-Fixed,2,bitonic_mesh
+table10__dart,IX,Titan23,MFS1,Non-Fixed,2,dart
+table10__openCV,IX,Titan23,MFS1,Non-Fixed,2,openCV
+table10__stap_qrd,IX,Titan23,MFS1,Non-Fixed,2,stap_qrd
+table10__minres,IX,Titan23,MFS1,Non-Fixed,2,minres
+table10__cholesky_bdti,IX,Titan23,MFS1,Non-Fixed,2,cholesky_bdti
+table10__denoise,IX,Titan23,MFS1,Non-Fixed,2,denoise
+table10__sparcT2_core,IX,Titan23,MFS1,Non-Fixed,2,sparcT2_core
+table10__gsm_switch,IX,Titan23,MFS1,Non-Fixed,2,gsm_switch
+table10__mes_noc,IX,Titan23,MFS1,Non-Fixed,2,mes_noc
+table10__LU_Network,IX,Titan23,MFS1,Non-Fixed,2,LU_Network
+table10__LU230,IX,Titan23,MFS1,Non-Fixed,2,LU230
+table10__sparcT1_chip2,IX,Titan23,MFS1,Non-Fixed,2,sparcT1_chip2
+table10__directrf,IX,Titan23,MFS1,Non-Fixed,2,directrf
+table10__bitcoin_miner,IX,Titan23,MFS1,Non-Fixed,2,bitcoin_miner
+table11__case1,X,TopoPart synthetic,MFS2,Non-Fixed,2,case1
+table11__case2,X,TopoPart synthetic,MFS2,Non-Fixed,2,case2
+table11__case3,X,TopoPart synthetic,MFS2,Non-Fixed,2,case3
+table11__case4,X,TopoPart synthetic,MFS2,Non-Fixed,2,case4
+table11__case5,X,TopoPart synthetic,MFS2,Non-Fixed,2,case5
+table11__case6,X,TopoPart synthetic,MFS2,Non-Fixed,2,case6
+table11__case7,X,TopoPart synthetic,MFS2,Non-Fixed,2,case7
+table11__case8,X,TopoPart synthetic,MFS2,Non-Fixed,2,case8

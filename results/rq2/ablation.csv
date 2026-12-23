@@ -1,0 +1,10 @@
+﻿control,metric,records_in_table_source,jointly_feasible_pairs,configurations,control_normalized,full_normalized,reduction_pct
+Shuffled communities,Cut,360,331,116,1,0.9232111210254177,7.678887897458231
+Shuffled communities,Con,360,331,116,1,0.8604369117888189,13.956308821118114
+Shuffled communities,Hop,360,331,116,1,0.9266007729691151,7.339922703088487
+Without sequential refinement,Cut,360,327,116,1,0.9937987107571128,0.6201289242887209
+Without sequential refinement,Con,360,327,116,1,0.9712233678255494,2.877663217445059
+Without sequential refinement,Hop,360,327,116,1,0.9917838828483038,0.8216117151696234
+Without joint assignment,Cut,149,148,111,1,0.9356636953851671,6.433630461483286
+Without joint assignment,Con,149,148,111,1,0.8743728509217832,12.562714907821682
+Without joint assignment,Hop,149,148,111,1,0.9258047326554996,7.419526734450043

@@ -1,0 +1,361 @@
+﻿control,case_id,records_in_table_source,jointly_feasible,in_quality_average,included_seeds
+Shuffled communities,table4__sparcT1_core,3,3,True,910003|920009|930011
+Shuffled communities,table4__neuron,3,2,True,910003|930011
+Shuffled communities,table4__stereo_vision,3,3,True,910003|920009|930011
+Shuffled communities,table4__des90,3,3,True,910003|920009|930011
+Shuffled communities,table4__SLAM_spheric,3,3,True,910003|920009|930011
+Shuffled communities,table4__cholesky_mc,3,3,True,910003|920009|930011
+Shuffled communities,table4__segmentation,3,3,True,910003|920009|930011
+Shuffled communities,table4__bitonic_mesh,3,3,True,910003|920009|930011
+Shuffled communities,table4__dart,3,0,False,
+Shuffled communities,table4__openCV,3,3,True,910003|920009|930011
+Shuffled communities,table4__stap_qrd,3,2,True,910003|930011
+Shuffled communities,table4__minres,3,2,True,910003|930011
+Shuffled communities,table4__cholesky_bdti,3,3,True,910003|920009|930011
+Shuffled communities,table4__denoise,3,3,True,910003|920009|930011
+Shuffled communities,table4__sparcT2_core,3,0,False,
+Shuffled communities,table4__gsm_switch,3,0,False,
+Shuffled communities,table4__mes_noc,3,2,True,920009|930011
+Shuffled communities,table4__LU_Network,3,2,True,920009|930011
+Shuffled communities,table4__LU230,3,3,True,910003|920009|930011
+Shuffled communities,table4__sparcT1_chip2,3,1,True,910003
+Shuffled communities,table4__directrf,3,2,True,910003|930011
+Shuffled communities,table5__case1,3,3,True,910003|920009|930011
+Shuffled communities,table5__case2,3,3,True,910003|920009|930011
+Shuffled communities,table5__case3,3,2,True,910003|920009
+Shuffled communities,table5__case4,3,1,True,930011
+Shuffled communities,table5__case5,3,1,True,910003
+Shuffled communities,table5__case6,3,2,True,920009|930011
+Shuffled communities,table5__case7,3,2,True,910003|930011
+Shuffled communities,table5__case8,3,0,False,
+Shuffled communities,table6__sparcT1_core,3,3,True,910003|920009|930011
+Shuffled communities,table6__neuron,3,3,True,910003|920009|930011
+Shuffled communities,table6__stereo_vision,3,3,True,910003|920009|930011
+Shuffled communities,table6__des90,3,3,True,910003|920009|930011
+Shuffled communities,table6__SLAM_spheric,3,3,True,910003|920009|930011
+Shuffled communities,table6__cholesky_mc,3,3,True,910003|920009|930011
+Shuffled communities,table6__segmentation,3,3,True,910003|920009|930011
+Shuffled communities,table6__bitonic_mesh,3,3,True,910003|920009|930011
+Shuffled communities,table6__dart,3,3,True,910003|920009|930011
+Shuffled communities,table6__openCV,3,3,True,910003|920009|930011
+Shuffled communities,table6__stap_qrd,3,3,True,910003|920009|930011
+Shuffled communities,table6__minres,3,3,True,910003|920009|930011
+Shuffled communities,table6__cholesky_bdti,3,3,True,910003|920009|930011
+Shuffled communities,table6__denoise,3,3,True,910003|920009|930011
+Shuffled communities,table6__sparcT2_core,3,3,True,910003|920009|930011
+Shuffled communities,table6__gsm_switch,3,3,True,910003|920009|930011
+Shuffled communities,table6__mes_noc,3,3,True,910003|920009|930011
+Shuffled communities,table6__LU_Network,3,3,True,910003|920009|930011
+Shuffled communities,table6__LU230,3,3,True,910003|920009|930011
+Shuffled communities,table6__sparcT1_chip2,3,3,True,910003|920009|930011
+Shuffled communities,table6__directrf,3,3,True,910003|920009|930011
+Shuffled communities,table7__case1,3,3,True,910003|920009|930011
+Shuffled communities,table7__case2,3,3,True,910003|920009|930011
+Shuffled communities,table7__case3,3,3,True,910003|920009|930011
+Shuffled communities,table7__case4,3,3,True,910003|920009|930011
+Shuffled communities,table7__case5,3,3,True,910003|920009|930011
+Shuffled communities,table7__case6,3,3,True,910003|920009|930011
+Shuffled communities,table7__case7,3,3,True,910003|920009|930011
+Shuffled communities,table7__case8,3,3,True,910003|920009|930011
+Shuffled communities,table8__sparcT1_core,3,3,True,910003|920009|930011
+Shuffled communities,table8__neuron,3,3,True,910003|920009|930011
+Shuffled communities,table8__stereo_vision,3,3,True,910003|920009|930011
+Shuffled communities,table8__des90,3,3,True,910003|920009|930011
+Shuffled communities,table8__SLAM_spheric,3,3,True,910003|920009|930011
+Shuffled communities,table8__cholesky_mc,3,3,True,910003|920009|930011
+Shuffled communities,table8__segmentation,3,3,True,910003|920009|930011
+Shuffled communities,table8__bitonic_mesh,3,3,True,910003|920009|930011
+Shuffled communities,table8__dart,3,3,True,910003|920009|930011
+Shuffled communities,table8__openCV,3,2,True,910003|930011
+Shuffled communities,table8__stap_qrd,3,3,True,910003|920009|930011
+Shuffled communities,table8__minres,3,3,True,910003|920009|930011
+Shuffled communities,table8__cholesky_bdti,3,3,True,910003|920009|930011
+Shuffled communities,table8__denoise,3,3,True,910003|920009|930011
+Shuffled communities,table8__sparcT2_core,3,3,True,910003|920009|930011
+Shuffled communities,table8__gsm_switch,3,3,True,910003|920009|930011
+Shuffled communities,table8__mes_noc,3,3,True,910003|920009|930011
+Shuffled communities,table8__LU_Network,3,3,True,910003|920009|930011
+Shuffled communities,table8__LU230,3,3,True,910003|920009|930011
+Shuffled communities,table8__sparcT1_chip2,3,3,True,910003|920009|930011
+Shuffled communities,table8__directrf,3,3,True,910003|920009|930011
+Shuffled communities,table9__case1,3,3,True,910003|920009|930011
+Shuffled communities,table9__case2,3,3,True,910003|920009|930011
+Shuffled communities,table9__case3,3,3,True,910003|920009|930011
+Shuffled communities,table9__case4,3,3,True,910003|920009|930011
+Shuffled communities,table9__case5,3,3,True,910003|920009|930011
+Shuffled communities,table9__case6,3,3,True,910003|920009|930011
+Shuffled communities,table9__case7,3,3,True,910003|920009|930011
+Shuffled communities,table9__case8,3,3,True,910003|920009|930011
+Shuffled communities,table10__sparcT1_core,3,3,True,910003|920009|930011
+Shuffled communities,table10__neuron,3,3,True,910003|920009|930011
+Shuffled communities,table10__stereo_vision,3,3,True,910003|920009|930011
+Shuffled communities,table10__des90,3,3,True,910003|920009|930011
+Shuffled communities,table10__SLAM_spheric,3,3,True,910003|920009|930011
+Shuffled communities,table10__cholesky_mc,3,3,True,910003|920009|930011
+Shuffled communities,table10__segmentation,3,3,True,910003|920009|930011
+Shuffled communities,table10__bitonic_mesh,3,3,True,910003|920009|930011
+Shuffled communities,table10__dart,3,3,True,910003|920009|930011
+Shuffled communities,table10__openCV,3,3,True,910003|920009|930011
+Shuffled communities,table10__stap_qrd,3,3,True,910003|920009|930011
+Shuffled communities,table10__minres,3,3,True,910003|920009|930011
+Shuffled communities,table10__cholesky_bdti,3,3,True,910003|920009|930011
+Shuffled communities,table10__denoise,3,3,True,910003|920009|930011
+Shuffled communities,table10__sparcT2_core,3,3,True,910003|920009|930011
+Shuffled communities,table10__gsm_switch,3,3,True,910003|920009|930011
+Shuffled communities,table10__mes_noc,3,3,True,910003|920009|930011
+Shuffled communities,table10__LU_Network,3,3,True,910003|920009|930011
+Shuffled communities,table10__LU230,3,3,True,910003|920009|930011
+Shuffled communities,table10__sparcT1_chip2,3,3,True,910003|920009|930011
+Shuffled communities,table10__directrf,3,3,True,910003|920009|930011
+Shuffled communities,table11__case1,3,3,True,910003|920009|930011
+Shuffled communities,table11__case2,3,3,True,910003|920009|930011
+Shuffled communities,table11__case3,3,3,True,910003|920009|930011
+Shuffled communities,table11__case4,3,3,True,910003|920009|930011
+Shuffled communities,table11__case5,3,3,True,910003|920009|930011
+Shuffled communities,table11__case6,3,3,True,910003|920009|930011
+Shuffled communities,table11__case7,3,3,True,910003|920009|930011
+Shuffled communities,table11__case8,3,3,True,910003|920009|930011
+Shuffled communities,table10__bitcoin_miner,3,3,True,910003|920009|930011
+Shuffled communities,table4__bitcoin_miner,3,2,True,910003|930011
+Shuffled communities,table6__bitcoin_miner,3,3,True,910003|920009|930011
+Shuffled communities,table8__bitcoin_miner,3,3,True,910003|920009|930011
+Without sequential refinement,table4__sparcT1_core,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table4__neuron,3,1,True,1300021
+Without sequential refinement,table4__stereo_vision,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table4__des90,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table4__SLAM_spheric,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table4__cholesky_mc,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table4__segmentation,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table4__bitonic_mesh,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table4__dart,3,0,False,
+Without sequential refinement,table4__openCV,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table4__stap_qrd,3,1,True,1300021
+Without sequential refinement,table4__minres,3,2,True,1100009|1300021
+Without sequential refinement,table4__cholesky_bdti,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table4__denoise,3,2,True,1200007|1300021
+Without sequential refinement,table4__sparcT2_core,3,0,False,
+Without sequential refinement,table4__gsm_switch,3,1,True,1300021
+Without sequential refinement,table4__mes_noc,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table4__LU_Network,3,0,False,
+Without sequential refinement,table4__LU230,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table4__sparcT1_chip2,3,0,False,
+Without sequential refinement,table4__directrf,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table5__case1,3,2,True,1100009|1200007
+Without sequential refinement,table5__case2,3,2,True,1200007|1300021
+Without sequential refinement,table5__case3,3,1,True,1200007
+Without sequential refinement,table5__case4,3,1,True,1100009
+Without sequential refinement,table5__case5,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table5__case6,3,2,True,1100009|1200007
+Without sequential refinement,table5__case7,3,1,True,1300021
+Without sequential refinement,table5__case8,3,2,True,1200007|1300021
+Without sequential refinement,table6__sparcT1_core,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__neuron,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__stereo_vision,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__des90,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__SLAM_spheric,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__cholesky_mc,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__segmentation,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__bitonic_mesh,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__dart,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__openCV,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__stap_qrd,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__minres,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__cholesky_bdti,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__denoise,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__sparcT2_core,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__gsm_switch,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__mes_noc,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__LU_Network,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__LU230,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__sparcT1_chip2,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table6__directrf,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table7__case1,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table7__case2,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table7__case3,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table7__case4,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table7__case5,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table7__case6,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table7__case7,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table7__case8,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__sparcT1_core,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__neuron,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__stereo_vision,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__des90,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__SLAM_spheric,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__cholesky_mc,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__segmentation,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__bitonic_mesh,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__dart,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__openCV,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__stap_qrd,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__minres,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__cholesky_bdti,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__denoise,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__sparcT2_core,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__gsm_switch,3,1,True,1200007
+Without sequential refinement,table8__mes_noc,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__LU_Network,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__LU230,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__sparcT1_chip2,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table8__directrf,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table9__case1,3,3,True,910003|920009|930011
+Without sequential refinement,table9__case2,3,3,True,910003|920009|930011
+Without sequential refinement,table9__case3,3,3,True,910003|920009|930011
+Without sequential refinement,table9__case4,3,3,True,910003|920009|930011
+Without sequential refinement,table9__case5,3,3,True,910003|920009|930011
+Without sequential refinement,table9__case6,3,3,True,910003|920009|930011
+Without sequential refinement,table9__case7,3,3,True,910003|920009|930011
+Without sequential refinement,table9__case8,3,3,True,910003|920009|930011
+Without sequential refinement,table10__sparcT1_core,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__neuron,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__stereo_vision,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__des90,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__SLAM_spheric,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__cholesky_mc,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__segmentation,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__bitonic_mesh,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__dart,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__openCV,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__stap_qrd,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__minres,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__cholesky_bdti,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__denoise,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__sparcT2_core,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__gsm_switch,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__mes_noc,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__LU_Network,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__LU230,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__sparcT1_chip2,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table10__directrf,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table11__case1,3,3,True,1100009|1200007|1300021
+Without sequential refinement,table11__case2,3,3,True,910003|920009|930011
+Without sequential refinement,table11__case3,3,3,True,910003|920009|930011
+Without sequential refinement,table11__case4,3,3,True,910003|920009|930011
+Without sequential refinement,table11__case5,3,3,True,910003|920009|930011
+Without sequential refinement,table11__case6,3,3,True,910003|920009|930011
+Without sequential refinement,table11__case7,3,3,True,910003|920009|930011
+Without sequential refinement,table11__case8,3,3,True,910003|920009|930011
+Without sequential refinement,table10__bitcoin_miner,3,3,True,910003|920009|930011
+Without sequential refinement,table4__bitcoin_miner,3,2,True,910003|930011
+Without sequential refinement,table6__bitcoin_miner,3,3,True,910003|920009|930011
+Without sequential refinement,table8__bitcoin_miner,3,3,True,910003|920009|930011
+Without joint assignment,table4__sparcT1_core,1,1,True,910003
+Without joint assignment,table4__neuron,1,1,True,910003
+Without joint assignment,table4__stereo_vision,1,1,True,910003
+Without joint assignment,table4__des90,1,1,True,910003
+Without joint assignment,table4__SLAM_spheric,1,1,True,910003
+Without joint assignment,table4__cholesky_mc,1,1,True,910003
+Without joint assignment,table4__segmentation,1,1,True,910003
+Without joint assignment,table4__bitonic_mesh,1,1,True,910003
+Without joint assignment,table4__dart,0,0,False,
+Without joint assignment,table4__openCV,1,1,True,910003
+Without joint assignment,table4__stap_qrd,1,1,True,910003
+Without joint assignment,table4__minres,1,1,True,910003
+Without joint assignment,table4__cholesky_bdti,1,1,True,910003
+Without joint assignment,table4__denoise,1,1,True,910003
+Without joint assignment,table4__sparcT2_core,0,0,False,
+Without joint assignment,table4__gsm_switch,0,0,False,
+Without joint assignment,table4__mes_noc,0,0,False,
+Without joint assignment,table4__LU_Network,0,0,False,
+Without joint assignment,table4__LU230,1,1,True,910003
+Without joint assignment,table4__sparcT1_chip2,1,1,True,910003
+Without joint assignment,table4__directrf,1,1,True,910003
+Without joint assignment,table5__case1,1,1,True,910003
+Without joint assignment,table5__case2,1,1,True,910003
+Without joint assignment,table5__case3,1,1,True,910003
+Without joint assignment,table5__case4,0,0,False,
+Without joint assignment,table5__case5,1,1,True,910003
+Without joint assignment,table5__case6,0,0,False,
+Without joint assignment,table5__case7,0,0,False,
+Without joint assignment,table5__case8,0,0,False,
+Without joint assignment,table6__sparcT1_core,1,1,True,910003
+Without joint assignment,table6__neuron,1,1,True,910003
+Without joint assignment,table6__stereo_vision,1,1,True,910003
+Without joint assignment,table6__des90,1,1,True,910003
+Without joint assignment,table6__SLAM_spheric,1,1,True,910003
+Without joint assignment,table6__cholesky_mc,1,1,True,910003
+Without joint assignment,table6__segmentation,1,1,True,910003
+Without joint assignment,table6__bitonic_mesh,1,1,True,910003
+Without joint assignment,table6__dart,1,1,True,910003
+Without joint assignment,table6__openCV,1,1,True,910003
+Without joint assignment,table6__stap_qrd,1,1,True,910003
+Without joint assignment,table6__minres,1,1,True,910003
+Without joint assignment,table6__cholesky_bdti,1,1,True,910003
+Without joint assignment,table6__denoise,1,1,True,910003
+Without joint assignment,table6__sparcT2_core,1,1,True,910003
+Without joint assignment,table6__gsm_switch,1,1,True,910003
+Without joint assignment,table6__mes_noc,1,1,True,910003
+Without joint assignment,table6__LU_Network,1,1,True,910003
+Without joint assignment,table6__LU230,1,1,True,910003
+Without joint assignment,table6__sparcT1_chip2,1,1,True,910003
+Without joint assignment,table6__directrf,1,1,True,910003
+Without joint assignment,table7__case1,1,1,True,910003
+Without joint assignment,table7__case2,1,1,True,910003
+Without joint assignment,table7__case3,1,1,True,910003
+Without joint assignment,table7__case4,1,1,True,910003
+Without joint assignment,table7__case5,1,1,True,910003
+Without joint assignment,table7__case6,1,1,True,910003
+Without joint assignment,table7__case7,1,1,True,910003
+Without joint assignment,table7__case8,1,1,True,910003
+Without joint assignment,table8__sparcT1_core,1,1,True,910003
+Without joint assignment,table8__neuron,1,1,True,910003
+Without joint assignment,table8__stereo_vision,1,1,True,910003
+Without joint assignment,table8__des90,1,1,True,910003
+Without joint assignment,table8__SLAM_spheric,1,1,True,910003
+Without joint assignment,table8__cholesky_mc,1,1,True,910003
+Without joint assignment,table8__segmentation,1,1,True,910003
+Without joint assignment,table8__bitonic_mesh,1,1,True,910003
+Without joint assignment,table8__dart,1,1,True,910003
+Without joint assignment,table8__openCV,1,1,True,910003
+Without joint assignment,table8__stap_qrd,1,1,True,910003
+Without joint assignment,table8__minres,1,1,True,910003
+Without joint assignment,table8__cholesky_bdti,1,1,True,910003
+Without joint assignment,table8__denoise,1,1,True,910003
+Without joint assignment,table8__sparcT2_core,1,1,True,910003
+Without joint assignment,table8__gsm_switch,1,1,True,910003
+Without joint assignment,table8__mes_noc,1,1,True,910003
+Without joint assignment,table8__LU_Network,1,1,True,910003
+Without joint assignment,table8__LU230,1,1,True,910003
+Without joint assignment,table8__sparcT1_chip2,1,1,True,910003
+Without joint assignment,table8__directrf,1,1,True,910003
+Without joint assignment,table9__case1,3,3,True,910003|920009|930011
+Without joint assignment,table9__case2,3,3,True,910003|920009|930011
+Without joint assignment,table9__case3,3,3,True,910003|920009|930011
+Without joint assignment,table9__case4,3,3,True,910003|920009|930011
+Without joint assignment,table9__case5,3,3,True,910003|920009|930011
+Without joint assignment,table9__case6,3,3,True,910003|920009|930011
+Without joint assignment,table9__case7,3,3,True,910003|920009|930011
+Without joint assignment,table9__case8,3,3,True,910003|920009|930011
+Without joint assignment,table10__sparcT1_core,1,1,True,910003
+Without joint assignment,table10__neuron,1,1,True,910003
+Without joint assignment,table10__stereo_vision,1,1,True,910003
+Without joint assignment,table10__des90,1,1,True,910003
+Without joint assignment,table10__SLAM_spheric,1,1,True,910003
+Without joint assignment,table10__cholesky_mc,1,1,True,910003
+Without joint assignment,table10__segmentation,1,1,True,910003
+Without joint assignment,table10__bitonic_mesh,1,1,True,910003
+Without joint assignment,table10__dart,1,1,True,910003
+Without joint assignment,table10__openCV,1,1,True,910003
+Without joint assignment,table10__stap_qrd,1,1,True,910003
+Without joint assignment,table10__minres,1,1,True,910003
+Without joint assignment,table10__cholesky_bdti,1,1,True,910003
+Without joint assignment,table10__denoise,1,1,True,910003
+Without joint assignment,table10__sparcT2_core,1,1,True,910003
+Without joint assignment,table10__gsm_switch,1,1,True,910003
+Without joint assignment,table10__mes_noc,1,1,True,910003
+Without joint assignment,table10__LU_Network,1,1,True,910003
+Without joint assignment,table10__LU230,1,1,True,910003
+Without joint assignment,table10__sparcT1_chip2,1,1,True,910003
+Without joint assignment,table10__directrf,1,1,True,910003
+Without joint assignment,table11__case1,1,1,True,910003
+Without joint assignment,table11__case2,3,3,True,910003|920009|930011
+Without joint assignment,table11__case3,3,3,True,910003|920009|930011
+Without joint assignment,table11__case4,3,3,True,910003|920009|930011
+Without joint assignment,table11__case5,3,3,True,910003|920009|930011
+Without joint assignment,table11__case6,3,3,True,910003|920009|930011
+Without joint assignment,table11__case7,3,3,True,910003|920009|930011
+Without joint assignment,table11__case8,3,3,True,910003|920009|930011
+Without joint assignment,table10__bitcoin_miner,3,3,True,910003|920009|930011
+Without joint assignment,table4__bitcoin_miner,3,2,True,910003|930011
+Without joint assignment,table6__bitcoin_miner,3,3,True,910003|920009|930011
+Without joint assignment,table8__bitcoin_miner,3,3,True,910003|920009|930011
